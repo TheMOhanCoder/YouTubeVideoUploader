@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="first.js"></script>
+    <!-- Include the qrcodejs library -->
+     <script src="https://cdn.jsdelivr.net/npm/qrcodejs2@0.0.2/build/qrcode.min.js"></script>
+
+</head>
+<body>
+    <button id="requestCamera">Request Camera Access</button> 
+
+    <video id="videoElement" autoplay></video>
+
+
+   
+
+
+
+
+    <script src="script.js"></script>
+
+
+  <script>
+
+
+
+    
+            document.getElementById('requestCamera').addEventListener('click', function() {
+            // Check if the browser supports getUserMedia
+                if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+                // Request access to the camera
+                navigator.mediaDevices.getUserMedia({ video: true })
+                    .then(function(stream) {
+                        // Get the video element and set the stream as its source
+                        var videoElement = document.getElementById('videoElement');
+                        videoElement.srcObject = stream;
+                        videoElement.play();
+                    })
+                    .catch(function(error) {
+                        // Handle error
+                        console.error('Error accessing the camera:', error);
+                    });
+            }else {
+                // Browser does not support getUserMedia
+                alert('Your browser does not support camera access.');
+                }
+            });
+
+
+    </script>
+</body>
+</html>

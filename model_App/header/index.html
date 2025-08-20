@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .header{
+            position: fixed;
+            top:0;
+            right:0;
+            left:0;
+            background-color: blue;
+            display: flex;
+            justify-content:space-between ;
+            height:50px;
+
+        }
+
+    .icon{
+        display: flex;
+        align-items: center;
+        margin-left: 50px;
+        font-size: 20px;
+
+    }
+
+    .list_icon{
+        display: flex;
+        align-items: center;
+       justify-content: space-around;
+       margin-right: 50px;
+     
+    }
+
+    li{
+        font-size: 22px;
+        color: aliceblue;
+    }
+
+    li:hover{
+        color: darkred;
+    }
+
+    .sodebar{
+        position: fixed;
+        top: 0;
+        left:0;
+        background-color:blanchedalmond;
+       
+       
+        height:100vh;
+        margin-top: 50px;
+        justify-content: space-evenly;
+        width: 200px;
+    }
+   .active{
+    opacity: 0;
+   }
+   ul, ol {
+    list-style-type: none;
+   
+}
+
+a{
+    color: white;
+}
+    </style>
+
+
+
+
+</head>
+<body>
+    <div class="header">
+        <div class="icon">
+           <button onclick="hidesidebar()">X</button>
+        </div>
+        <div >
+            <ul class="list_icon">
+            <li><a href="#">HOME</a></li>
+            <li>CREATE</li>
+            <li>ABOUT</li>
+            <li>CONTACT</li>
+            </ul>
+        </div>
+        
+    </div>
+
+    <div class="sodebar">
+        <div class="child_div">
+       <div>
+          HOME
+       </div>
+       <div>
+        HOME
+     </div>
+     <div>
+        HOME
+     </div>
+    </div>
+    </div>
+
+
+   <script src="./index.js"></script>
+
+    
+</body>
+</html>
